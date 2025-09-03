@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهادة إتمام</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .certificate {
+            background: white;
+            border: 3px solid #2c3e50;
+            border-radius: 15px;
+            padding: 60px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .certificate::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            bottom: 20px;
+            border: 1px solid #34495e;
+            border-radius: 10px;
+            pointer-events: none;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin: 0 0 10px 0;
+        }
+        
+        .subtitle {
+            font-size: 24px;
+            color: #34495e;
+            margin: 0;
+        }
+        
+        .content {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .award-text {
+            font-size: 28px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .student-name {
+            font-size: 32px;
+            font-weight: 600;
+            color: #e74c3c;
+            margin: 20px 0;
+            padding: 10px;
+            border: 2px solid #e74c3c;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        
+        .stage-text {
+            font-size: 20px;
+            color: #34495e;
+            margin-bottom: 15px;
+        }
+        
+        .stage-name {
+            font-size: 24px;
+            font-weight: 600;
+            color: #27ae60;
+            margin: 15px 0;
+        }
+        
+        .quran-portion {
+            font-size: 16px;
+            color: #7f8c8d;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        
+        .date {
+            font-size: 16px;
+            color: #34495e;
+            margin: 30px 0;
+        }
+        
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-top: 40px;
+        }
+        
+        .teacher-signature {
+            text-align: right;
+        }
+        
+        .teacher-label {
+            font-size: 14px;
+            color: #34495e;
+            margin-bottom: 5px;
+        }
+        
+        .teacher-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .certificate-id {
+            text-align: left;
+            font-size: 12px;
+            color: #95a5a6;
+        }
+        
+        .platform-name {
+            text-align: center;
+            font-size: 12px;
+            color: #7f8c8d;
+            margin-top: 30px;
+        }
+        
+        .border-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(44, 62, 80, 0.03) 10px,
+                rgba(44, 62, 80, 0.03) 20px
+            );
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="certificate">
+        <div class="border-pattern"></div>
+        
+        <div class="header">
+            <h1 class="title">شهادة إتمام</h1>
+            <p class="subtitle">Certificate of Completion</p>
+        </div>
+        
+        <div class="content">
+            <p class="award-text">تم منح هذه الشهادة إلى</p>
+            <div class="student-name">student@islamic.edu</div>
+            
+            <p class="stage-text">لإتمام مرحلة</p>
+            <div class="stage-name">إتقان لغتي (الرشيدي)</div>
+            
+            
+            
+            <p class="date">تاريخ الإتمام: ٣٠ أغسطس ٢٠٢٥</p>
+        </div>
+        
+        <div class="footer">
+            <div class="teacher-signature">
+                <p class="teacher-label">المعلم:</p>
+                <p class="teacher-name">teacher@islamic.edu</p>
+            </div>
+            
+            <div class="certificate-id">
+                رقم الشهادة: 4e2d3bdc-c7fb-440e-a0ef-52a4d5f7ef0a
+            </div>
+        </div>
+        
+        <div class="platform-name">
+            منصة التعلم الإسلامي - Islamic Learning Platform
+        </div>
+    </div>
+</body>
+</html>
